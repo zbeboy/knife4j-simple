@@ -89,6 +89,7 @@ _[knife4j-openapi3-spring-boot4-webflux-starter](knife4j-openapi3-spring-boot4-w
 ### knife4j-openapi3-spring-boot4-starter
 | 版本          | Spring doc | Spring boot | JDK |
 |-------------|------------|-------------|-----|
+| 1.3-RELEASE | 3.3.0      | 4.2.1       | 17  |
 | 1.2-RELEASE | 3.1.1      | 4.1.1         | 17  |
 | 1.1-RELEASE | 3.1.1      | 4.1.1         | 17  |
 
@@ -107,10 +108,13 @@ _[knife4j-openapi3-spring-boot4-webflux-starter](knife4j-openapi3-spring-boot4-w
 ### knife4j-openapi3-spring-boot4-webflux-starter
 | 版本          | Spring doc | Spring boot | JDK |
 |-------------|------------|-------------|-----|
-| 1.2-RELEASE | 3.1.1      | 4.1.1         | 17  |
-| 1.1-RELEASE | 3.1.1      | 4.1.1         | 17  |
+| 1.3-RELEASE | 3.3.0      | 4.2.1       | 17  |
+| 1.2-RELEASE | 3.1.1      | 4.1.1       | 17  |
+| 1.1-RELEASE | 3.1.1      | 4.1.1       | 17  |
 
 # 发布说明
+## 1.3-RELEASE
+1. 升级Spring doc到3.3.0，适配Spring boot 4.2.1
 ## 1.2-RELEASE
 1. 修复1.0中基础base鉴权失效问题
 ## 1.1-RELEASE
