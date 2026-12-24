@@ -82,6 +82,7 @@ _[knife4j-openapi3-spring-boot4-webflux-starter](knife4j-openapi3-spring-boot4-w
 ### knife4j-openapi3-spring-boot3-starter
 | 版本          | Spring doc | Spring boot | JDK |
 |-------------|------------|-------------|-----|
+| 1.3-RELEASE | 2.10.3     | 3.5.16         | 17  |
 | 1.2-RELEASE | 2.9.1      | 3.5.16         | 17  |
 | 1.1-RELEASE | 2.9.1      | 3.5.16         | 17  |
 | 1.0-RELEASE | 2.9.1      | 3.5.16         | 17  |
@@ -102,6 +103,7 @@ _[knife4j-openapi3-spring-boot4-webflux-starter](knife4j-openapi3-spring-boot4-w
 ### knife4j-openapi3-spring-boot3-webflux-starter
 | 版本          | Spring doc | Spring boot | JDK |
 |-------------|------------|-------------|-----|
+| 1.3-RELEASE | 2.10.3     | 3.5.16         | 17  |
 | 1.2-RELEASE | 2.9.1      | 3.5.16         | 17  |
 | 1.1-RELEASE | 2.9.1      | 3.5.16         | 17  |
 
